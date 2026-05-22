@@ -155,7 +155,11 @@ export class Update implements OnInit {
         tap(() => {
           this.removeSlugUnavailableError(slugControl);
         }),
-        filter((slug): slug is string => !!slug && slugControl.valid),
+        filter((slug): slug is string => {
+          const currentSlug = this.profile()?.slug;
+
+          return !!slug && slugControl.valid && slug !== currentSlug;
+        }),
         tap(() => {
           this.isCheckingSlug = true;
           this.cdr.markForCheck();
