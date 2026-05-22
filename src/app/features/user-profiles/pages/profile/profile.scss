@@ -42,20 +42,6 @@
       gap: 1.25rem;
       margin-top: 1rem;
 
-      .public-profile-avatar {
-        width: 72px;
-        height: 72px;
-        border-radius: 50%;
-        display: grid;
-        place-items: center;
-        font-size: 2rem;
-        font-weight: 700;
-        flex: 0 0 auto;
-
-        background: var(--md-sys-color-primary-container);
-        color: var(--md-sys-color-on-primary-container);
-      }
-
       .public-profile-info {
         display: flex;
         flex-direction: column;

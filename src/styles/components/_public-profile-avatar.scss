@@ -1,0 +1,29 @@
+@mixin public-profile-avatar($size, $font-size) {
+  display: grid;
+  place-items: center;
+
+  width: $size;
+  height: $size;
+
+  border-radius: 50%;
+
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+
+  font-size: $font-size;
+  font-weight: 700;
+
+  flex-shrink: 0;
+}
+
+.public-profile-avatar--lg {
+  @include public-profile-avatar(72px, 2rem);
+}
+
+.public-profile-avatar--md {
+  @include public-profile-avatar(42px, 1rem);
+}
+
+.public-profile-avatar--sm {
+  @include public-profile-avatar(32px, 0.875rem);
+}

@@ -25,22 +25,6 @@
   padding: 0;
 }
 
-.user-avatar {
-  display: grid;
-  place-items: center;
-
-  width: 32px;
-  height: 32px;
-
-  border-radius: 50%;
-
-  background: var(--mat-sys-primary-container);
-  color: var(--mat-sys-on-primary-container);
-
-  font-size: 0.85rem;
-  font-weight: 700;
-}
-
 .user-menu-header {
   display: flex;
   flex-direction: column;
