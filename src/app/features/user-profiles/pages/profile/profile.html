@@ -40,6 +40,7 @@
         <mat-card-content>
           <h2>{{ 'userProfiles.profile.profileNotCreated.title' | translate }}</h2>
           <p>{{ 'userProfiles.profile.profileNotCreated.description' | translate }}</p>
+
           <a matButton="tonal" [routerLink]="siteUrls.userProfiles.update">
             {{ 'userProfiles.profile.profileNotCreated.action' | translate }}
           </a>
@@ -60,9 +61,15 @@
           </div>
 
           <div class="public-profile-card">
-            <div class="public-profile-avatar--lg">
-              {{ currentProfile()?.nickname?.charAt(0) }}
-            </div>
+            <button
+              type="button"
+              class="public-profile-avatar-button"
+              (click)="openAvatarUploadFormDialog()"
+            >
+              <div class="public-profile-avatar--lg">
+                {{ currentProfile()?.nickname?.charAt(0) }}
+              </div>
+            </button>
 
             <div class="public-profile-info">
               <h3>{{ currentProfile()?.nickname }}</h3>

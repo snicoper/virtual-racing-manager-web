@@ -1,0 +1,30 @@
+.avatar-upload-form-dialog {
+  min-width: 420px;
+
+  .dialog-header {
+    padding: 1.5rem 1.5rem 0;
+
+    .dialog-header-content {
+      h2[mat-dialog-title] {
+        margin: 0;
+        padding: 0;
+        position: relative;
+        left: -0.5rem;
+      }
+    }
+
+    .dialog-subtitle {
+      margin: 0.5rem 0 0;
+      color: rgb(255 255 255 / 70%);
+      font-size: 0.95rem;
+    }
+  }
+
+  mat-dialog-content {
+    padding: 0.75rem 1.5rem;
+  }
+
+  mat-dialog-actions {
+    padding: 0 1.5rem 1.5rem;
+  }
+}

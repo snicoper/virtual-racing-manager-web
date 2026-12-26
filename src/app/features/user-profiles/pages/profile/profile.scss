@@ -42,6 +42,13 @@
       gap: 1.25rem;
       margin-top: 1rem;
 
+      .public-profile-avatar-button {
+        border: 0;
+        padding: 0;
+        background: transparent;
+        cursor: pointer;
+      }
+
       .public-profile-info {
         display: flex;
         flex-direction: column;

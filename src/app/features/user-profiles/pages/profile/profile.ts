@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
+import { MatDialog, MatDialogModule } from '@angular/material/dialog';
 import { MatIcon } from '@angular/material/icon';
 import { RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
@@ -12,6 +13,7 @@ import { PageHeader } from '../../../../layout/page-header/page-header';
 import { PageLayout } from '../../../../layout/page-layout/page-layout';
 import { CountryFlagPipe } from '../../../../shared/pipes/country-flag.pipe';
 import { DateTimeFormatPipe } from '../../../../shared/pipes/date-time-format.pipe';
+import { AvatarUploadFormDialog } from '../../components/avatar-upload-form-dialog/avatar-upload-form-dialog';
 
 @Component({
   selector: 'vrm-profile',
@@ -20,6 +22,7 @@ import { DateTimeFormatPipe } from '../../../../shared/pipes/date-time-format.pi
     MatIcon,
     MatCardModule,
     MatButtonModule,
+    MatDialogModule,
     TranslatePipe,
     PageLayout,
     PageHeader,
@@ -33,6 +36,7 @@ import { DateTimeFormatPipe } from '../../../../shared/pipes/date-time-format.pi
 export class Profile {
   private readonly authService = inject(AuthService);
   private readonly currentProfileStateService = inject(CurrentProfileStateService);
+  private readonly dialog = inject(MatDialog);
 
   protected readonly currentUser = this.authService.state.user;
   protected readonly currentProfile = this.currentProfileStateService.state.profile;
@@ -41,6 +45,16 @@ export class Profile {
   protected loading = false;
   protected readonly siteUrls = SiteUrls;
   protected readonly breadcrumbItems = this.buildBreadcrumbItems();
+
+  protected openAvatarUploadFormDialog(): void {
+    this.dialog.open(AvatarUploadFormDialog, {
+      width: '420px',
+      autoFocus: false,
+      position: {
+        top: '18%',
+      },
+    });
+  }
 
   private buildBreadcrumbItems(): BreadcrumbItem[] {
     return [

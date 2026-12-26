@@ -111,6 +111,12 @@
         "firstName": "First Name",
         "lastName": "Last Name"
       }
+    },
+    "avatarUpload": {
+      "title": "Upload Avatar",
+      "subtitle": "Upload a new avatar",
+      "submit": "Upload",
+      "cancel": "Cancel"
     }
   },
   "validation": {
@@ -119,6 +125,8 @@
     "minlength": "{{field}} must be at least {{requiredLength}} characters",
     "passwordMismatch": "Passwords do not match",
     "slug": "{{field}} can only contain lowercase letters, numbers and hyphens",
-    "slugUnavailable": "This slug is already taken"
+    "slugUnavailable": "This slug is already taken",
+    "invalidAvatarMimeType": "Invalid avatar mime type",
+    "fileIsRequired": "File is required"
   }
 }
